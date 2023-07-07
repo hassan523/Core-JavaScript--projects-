@@ -4,9 +4,9 @@
   "description": "no dec",
   "main": "index.js",
   "scripts": {
-    "dev": "webpack --mode development",
-    "build": "webpack --mode production",
-    "start": "webpack server --mode development --open"
+    "dev": "node init && webpack --mode development",
+    "build": "node init && webpack --mode production",
+    "start": "node init && webpack server --mode development --open"
   },
   "author": "",
   "license": "ISC",
